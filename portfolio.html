@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Social Effect</title>
+<meta name="description" content="Social Effect portfolio — logos, business cards, booklets, packaging, signage and branding work for brands across Armenia.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Armenian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ring" viewBox="0 0 100 100">
+    <mask id="rm"><rect width="100" height="100" fill="#fff"/><rect y="44" width="100" height="12" fill="#000"/></mask>
+    <path fill="currentColor" fill-rule="evenodd" mask="url(#rm)"
+      d="M12,50a38,38 0 1,0 76,0a38,38 0 1,0 -76,0Z M33,50a17,17 0 1,0 34,0a17,17 0 1,0 -34,0Z"/>
+  </symbol>
+</svg>
+
+<nav class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="Social Effect home">
+    <img src="assets/brand-mono-white.png" alt="Social Effect monogram">
+    <span>Social Effect</span>
+  </a>
+  <div class="nav-links">
+    <a href="index.html#services" data-en="Services" data-hy="Ծառայություններ">Services</a>
+    <a href="team.html" data-en="Team" data-hy="Թիմ">Team</a>
+    <a href="advertising.html" data-en="Advertising" data-hy="Գովազդ">Advertising</a>
+    <a href="design.html" class="current" data-en="Design" data-hy="Դիզայն">Design</a>
+    <a href="contact.html" data-en="Contact" data-hy="Կապ">Contact</a>
+  </div>
+  <div class="nav-right">
+    <div class="lang" role="group" aria-label="Language">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="hy">ՀՅ</button>
+    </div>
+    <a href="contact.html" class="btn btn-primary" data-en="Let's talk" data-hy="Կապ հաստատել">Let's talk</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html#services"><span data-en="Services" data-hy="Ծառայություններ">Services</span><span class="idx">01</span></a>
+  <a href="team.html"><span data-en="Team" data-hy="Թիմ">Team</span><span class="idx">02</span></a>
+  <a href="advertising.html"><span data-en="Advertising" data-hy="Գովազդ">Advertising</span><span class="idx">03</span></a>
+  <a href="design.html"><span data-en="Design" data-hy="Դիզայն">Design</span><span class="idx">04</span></a>
+  <a href="contact.html"><span data-en="Contact" data-hy="Կապ">Contact</span><span class="idx">05</span></a>
+</div>
+
+<section class="sec dark" id="portfolio" style="padding-top:clamp(120px,15vw,170px)">
+  <div class="wrap">
+    <div class="kicker" style="justify-content:center;margin-bottom:26px"><span data-en="Portfolio" data-hy="Պորտֆոլիո">Portfolio</span></div>
+    <div class="pf-view-head">
+      <button class="pf-nav-btn" id="pfPrev" aria-label="Previous category">&#8592;</button>
+      <div class="pf-cat-title">
+        <div class="idx" id="pfIdx">01 / 07</div>
+        <h2 id="pfTitle">Logo Design</h2>
+      </div>
+      <button class="pf-nav-btn" id="pfNext" aria-label="Next category">&#8594;</button>
+    </div>
+    <div class="pf-dots" id="pfDots"></div>
+    <div class="gallery" id="gallery"></div>
+    <div class="pf-empty" id="pfEmpty" style="display:none">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>
+      <p id="pfEmptyText"></p>
+      <a href="contact.html" class="btn btn-primary" data-en="Request examples <span class='arrow'>↗</span>" data-hy="Խնդրել օրինակներ <span class='arrow'>↗</span>">Request examples <span class="arrow">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec cta" id="contact">
+  <svg class="ring-deco" aria-hidden="true"><use href="#ring"/></svg>
+  <div class="wrap cta-inner">
+    <div class="kicker" style="color:#160c04"><span data-en="Like what you see?" data-hy="Դու՞ր եկավ տեսածը">Like what you see?</span></div>
+    <h2 data-en="Let's design yours next." data-hy="Հաջորդը ձերը ձևավորենք։">Let's design yours next.</h2>
+    <p class="sub" data-en="Tell us what you need and we'll turn it around — polished and print-ready." data-hy="Ասեք, թե ինչ է պետք, և մենք կպատրաստենք այն՝ հղկված և տպագրության պատրաստ։">Tell us what you need and we'll turn it around — polished and print-ready.</p>
+    <div class="cta-actions">
+      <a href="contact.html" class="btn btn-dark btn-xl" data-en="Contact us <span class='arrow'>↗</span>" data-hy="Կապ մեզ հետ <span class='arrow'>↗</span>">Contact us <span class="arrow">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <a class="brand" href="index.html"><img src="assets/brand-mono-orange.png" alt="Social Effect"></a>
+      <div class="footer-nav">
+        <a href="index.html#services" data-en="Services" data-hy="Ծառայություններ">Services</a>
+        <a href="team.html" data-en="Team" data-hy="Թիմ">Team</a>
+        <a href="advertising.html" data-en="Advertising" data-hy="Գովազդ">Advertising</a>
+        <a href="design.html" data-en="Design" data-hy="Դիզայն">Design</a>
+        <a href="contact.html" data-en="Contact" data-hy="Կապ">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bot">
+      <span>© <span id="yr"></span> Social Effect · <span data-en="Yerevan, Armenia" data-hy="Երևան, Հայաստան">Yerevan, Armenia</span></span>
+      <span class="tag" data-en="From ideas to realization" data-hy="Մտքերից մինչ իրականացում">From ideas to realization</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox"><button class="lb-close" id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="Portfolio piece"></div>
+
+<script>
+const PF=[
+  {id:'logos', en:'Logo Design', hy:'Լոգոյի ստեղծում', items:[
+    {img:'assets/portfolio/l_02.jpg',t:'Citynova'},{img:'assets/portfolio/l_03.jpg',t:'Trinity Trade'},{img:'assets/portfolio/l_05.jpg',t:'AirGroup'},{img:'assets/portfolio/l_06.jpg',t:'Asashin'},{img:'assets/portfolio/l_07.jpg',t:'Royal Crown'},{img:'assets/portfolio/l_08.jpg',t:'Chess of HRM'},{img:'assets/portfolio/l_09.jpg',t:'Uventa Clinic'},{img:'assets/portfolio/l_11.jpg',t:'Social Effect'},{img:'assets/portfolio/l_12.jpg',t:'White Stone'},{img:'assets/portfolio/l_13.jpg',t:'Lucea'},{img:'assets/portfolio/l_14.jpg',t:'Tasty House'}]},
+  {id:'business-cards', en:'Business Cards', hy:'Այցեքարտեր', items:[
+    {img:'assets/portfolio/w_18.jpg',t:'Harvy — Business Cards'},{img:'assets/portfolio/w_15.jpg',t:'Grooming Loyalty Card'},{img:'assets/portfolio/w_09.jpg',t:'Bésame — Gift Card'},{img:'assets/portfolio/w_20.jpg',t:'Natali — Gift Card'},{img:'assets/portfolio/w_21.jpg',t:'Gift Card'}]},
+  {id:'booklets', en:'Booklets & Brochures', hy:'Գրքույկներ', items:[
+    {img:'assets/portfolio/w_10.jpg',t:'Bésame — Brochure'},{img:'assets/portfolio/w_19.jpg',t:'Filishin — Booklet'},{img:'assets/portfolio/w_13.jpg',t:'Castleteach — Certificate'},{img:'assets/portfolio/w_16.jpg',t:'Certificate'}]},
+  {id:'packaging', en:'Packaging', hy:'Փաթեթավորում', items:[
+    {img:'assets/portfolio/w_07.jpg',t:'Meinl — Gift Box'},{img:'assets/portfolio/w_12.jpg',t:'Product Packaging'}]},
+  {id:'signage', en:'Signage & Displays', hy:'Ցուցատախտակ և ցուցափեղկ', items:[
+    {img:'assets/portfolio/w_06.jpg',t:'Retail Display'},{img:'assets/portfolio/w_08.jpg',t:'Natali — Storefront Ad'},{img:'assets/portfolio/w_14.jpg',t:'Natali — Storefront'},{img:'assets/portfolio/w_17.jpg',t:'Harvy — Banners'}]},
+  {id:'branding', en:'Branding', hy:'Բրենդինգ', items:[
+    {img:'assets/portfolio/w_01.jpg',t:'Social Effect — Apparel'},{img:'assets/portfolio/w_02.jpg',t:'Social Effect — ID & Lanyard'},{img:'assets/portfolio/w_03.jpg',t:'Natali — Vehicle Branding'},{img:'assets/portfolio/w_11.jpg',t:'Fleet Branding'}]},
+];
+const EMPTY={en:"Menu samples are on their way — ask us and we'll send examples.", hy:"Մենյուի օրինակները շուտով կլինեն — գրեք մեզ, և կուղարկենք։"};
+
+let lang='en';
+let idx=0;
+const gallery=document.getElementById('gallery'), empty=document.getElementById('pfEmpty');
+const titleEl=document.getElementById('pfTitle'), idxEl=document.getElementById('pfIdx'), dotsEl=document.getElementById('pfDots');
+
+dotsEl.innerHTML=PF.map((c,i)=>`<button class="pf-dot" data-i="${i}" aria-label="${c.en}"></button>`).join('');
+
+function render(){
+  const c=PF[idx];
+  titleEl.textContent=c[lang];
+  idxEl.textContent=String(idx+1).padStart(2,'0')+' / '+String(PF.length).padStart(2,'0');
+  [...dotsEl.children].forEach((d,i)=>d.classList.toggle('active',i===idx));
+  if(c.items.length){
+    empty.style.display='none'; gallery.style.display='';
+    gallery.innerHTML=c.items.map(w=>`<figure class="gallery-item" data-full="${w.img}?v=2"><img loading="eager" decoding="async" src="${w.img}?v=2" alt="${w.t}"><figcaption>${w.t}</figcaption></figure>`).join('');
+  } else {
+    gallery.style.display='none'; gallery.innerHTML='';
+    empty.style.display='block';
+    document.getElementById('pfEmptyText').textContent=EMPTY[lang];
+  }
+  if(history.replaceState) history.replaceState(null,'','#'+c.id);
+}
+function go(n){ idx=(n+PF.length)%PF.length; render(); }
+
+document.getElementById('pfPrev').addEventListener('click',()=>go(idx-1));
+document.getElementById('pfNext').addEventListener('click',()=>go(idx+1));
+dotsEl.addEventListener('click',e=>{const b=e.target.closest('.pf-dot');if(b)go(+b.dataset.i);});
+addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(idx-1);if(e.key==='ArrowRight')go(idx+1);});
+
+// lightbox
+const lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg');
+function closeLb(){lb.classList.remove('open');document.body.style.overflow='';lbImg.removeAttribute('src');}
+gallery.addEventListener('click',e=>{const it=e.target.closest('.gallery-item');if(!it)return;lbImg.src=it.dataset.full;lb.classList.add('open');document.body.style.overflow='hidden';});
+document.getElementById('lbClose').addEventListener('click',closeLb);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb();});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeLb();});
+
+// language
+function apply(){document.querySelectorAll('[data-en]').forEach(el=>{const v=el.dataset[lang];if(v!=null)el.innerHTML=v;});document.documentElement.lang=lang;document.body.classList.toggle('lang-hy',lang==='hy');render();}
+document.querySelectorAll('.lang button').forEach(b=>{b.addEventListener('click',()=>{lang=b.dataset.lang;document.querySelectorAll('.lang button').forEach(x=>x.classList.toggle('active',x===b));apply();});});
+
+// nav + burger
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40),{passive:true});
+const burger=document.getElementById('burger'), mm=document.getElementById('mobileMenu');
+burger.addEventListener('click',()=>{mm.classList.toggle('open');document.body.style.overflow=mm.classList.contains('open')?'hidden':'';});
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mm.classList.remove('open');document.body.style.overflow='';}));
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+// start from hash if present
+const h=(location.hash||'').replace('#','');
+const start=PF.findIndex(c=>c.id===h);
+if(start>=0) idx=start;
+addEventListener('hashchange',()=>{const id=(location.hash||'').replace('#','');const i=PF.findIndex(c=>c.id===id);if(i>=0&&i!==idx){idx=i;render();}});
+apply();
+// preload every category's images so switching is instant (no layout jump)
+setTimeout(()=>{PF.forEach(c=>c.items.forEach(w=>{const im=new Image();im.src=w.img+'?v=2';}));},300);
+</script>
+</body>
+</html>
