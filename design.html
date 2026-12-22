@@ -9,7 +9,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Armenian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=6">
+<link rel="canonical" href="https://socialeffect.am/design.html">
 </head>
 <body>
 
@@ -91,7 +92,7 @@
     <h2 data-en="Let's design it together." data-hy="Ձևավորենք այն միասին։">Let's design it together.</h2>
     <p class="sub" data-en="Tell us what you need designed and we'll turn it around — polished and print-ready." data-hy="Ասեք, թե ինչ է պետք ձևավորել, և մենք կպատրաստենք այն՝ հղկված և տպագրության պատրաստ։">Tell us what you need designed and we'll turn it around — polished and print-ready.</p>
     <div class="cta-actions">
-      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=social.effect.team@gmail.com&su=Project%20inquiry" target="_blank" rel="noopener" class="btn btn-dark" data-en="Email us <span class='arrow'>↗</span>" data-hy="Գրեք մեզ <span class='arrow'>↗</span>">Email us <span class="arrow">↗</span></a>
+      <a href="mailto:social.effect.team@gmail.com?subject=Project%20enquiry" class="btn btn-dark" data-en="Email us <span class='arrow'>↗</span>" data-hy="Գրեք մեզ <span class='arrow'>↗</span>">Email us <span class="arrow">↗</span></a>
       <a href="index.html" class="btn btn-ghost" style="color:#160c04;border-color:rgba(22,12,4,.35)" data-en="← All services" data-hy="← Բոլոր ծառայությունները">← All services</a>
     </div>
   </div>
@@ -111,13 +112,14 @@
     </div>
     <div class="footer-bot">
       <span>© <span id="yr"></span> Social Effect · <span data-en="Yerevan, Armenia" data-hy="Երևան, Հայաստան">Yerevan, Armenia</span></span>
-      <span class="tag" data-en="From ideas to realization" data-hy="Մտքերից մինչ իրականացում">From ideas to realization</span>
+      <span class="tag" data-en="From ideas to realisation" data-hy="Մտքերից մինչ իրականացում">From ideas to realisation</span>
     </div>
   </div>
 </footer>
 
+<script src="site.js"></script>
 <script>
-let lang='en';
+let lang = siteLanguage("Դիզայն", "Լոգոների, փաթեթավորման և տպագիր նյութերի դիզայն։");
 function apply(){document.querySelectorAll('[data-en]').forEach(el=>{const v=el.dataset[lang];if(v!=null)el.innerHTML=v;});document.documentElement.lang=lang;document.body.classList.toggle('lang-hy',lang==='hy');}
 document.querySelectorAll('.lang button').forEach(b=>{b.addEventListener('click',()=>{lang=b.dataset.lang;document.querySelectorAll('.lang button').forEach(x=>x.classList.toggle('active',x===b));apply();});});
 const nav=document.getElementById('nav');

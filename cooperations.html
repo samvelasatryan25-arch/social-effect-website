@@ -164,7 +164,9 @@ form button[type=submit]{font-size:14px;padding:14px 26px}
   *{animation-duration:.001ms!important;transition-duration:.001ms!important}
   .reveal{opacity:1;transform:none}
 }
-</style>
+@media(max-width:1100px){.nav-links,.nav-right .btn{display:none}.burger{display:flex}.hero h1 .hl,.btn{white-space:normal}h1,h2,.btn{overflow-wrap:anywhere}.sec h2{max-width:100%}}
+.lang-hy .sec h2{max-width:100%;overflow-wrap:anywhere;font-size:clamp(26px,4.4vw,60px);line-height:1.14}</style>
+<link rel="canonical" href="https://socialeffect.am/cooperations.html">
 </head>
 <body>
 
@@ -184,9 +186,9 @@ form button[type=submit]{font-size:14px;padding:14px 26px}
   </a>
   <div class="nav-links">
     <a href="index.html#services" data-en="Services" data-hy="Ծառայություններ">Services</a>
-    <a href="index.html#packages" data-en="Packages" data-hy="Փաթեթներ">Packages</a>
-    <a href="index.html#advertising" data-en="Advertising" data-hy="Գովազդ">Advertising</a>
-    <a href="index.html#design" data-en="Design" data-hy="Դիզայն">Design</a>
+    <a href="portfolio.html" data-en="Portfolio" data-hy="Պորտֆոլիո">Portfolio</a>
+    <a href="advertising.html" data-en="Advertising" data-hy="Գովազդ">Advertising</a>
+    <a href="design.html" data-en="Design" data-hy="Դիզայն">Design</a>
     <a href="cooperations.html" class="here" data-en="Cooperations" data-hy="Համագործակցություն">Cooperations</a>
   </div>
   <div class="nav-right">
@@ -201,9 +203,9 @@ form button[type=submit]{font-size:14px;padding:14px 26px}
 
 <div class="mobile-menu" id="mobileMenu">
   <a href="index.html#services"><span data-en="Services" data-hy="Ծառայություններ">Services</span><span class="idx">01</span></a>
-  <a href="index.html#packages"><span data-en="Packages" data-hy="Փաթեթներ">Packages</span><span class="idx">02</span></a>
-  <a href="index.html#advertising"><span data-en="Advertising" data-hy="Գովազդ">Advertising</span><span class="idx">03</span></a>
-  <a href="index.html#design"><span data-en="Design" data-hy="Դիզայն">Design</span><span class="idx">04</span></a>
+  <a href="portfolio.html"><span data-en="Portfolio" data-hy="Պորտֆոլիո">Portfolio</span><span class="idx">02</span></a>
+  <a href="advertising.html"><span data-en="Advertising" data-hy="Գովազդ">Advertising</span><span class="idx">03</span></a>
+  <a href="design.html"><span data-en="Design" data-hy="Դիզայն">Design</span><span class="idx">04</span></a>
   <a href="cooperations.html"><span data-en="Cooperations" data-hy="Համագործակցություն">Cooperations</span><span class="idx">05</span></a>
   <a href="#start"><span data-en="Contact" data-hy="Կապ">Contact</span><span class="idx">06</span></a>
 </div>
@@ -245,7 +247,7 @@ form button[type=submit]{font-size:14px;padding:14px 26px}
       <div class="side-contacts">
         <div class="cc"><small data-en="Email" data-hy="Էլ. հասցե">Email</small><a href="mailto:social.effect.team@gmail.com">social.effect.team@gmail.com</a></div>
         <div class="cc"><small data-en="Phone" data-hy="Հեռախոս">Phone</small><a href="tel:+37441403319">+374 41 40 33 19</a></div>
-        <div class="cc"><small data-en="Instagram" data-hy="Instagram">Instagram</small><a href="https://instagram.com/social_effect_" target="_blank" rel="noopener">@social_effect_</a></div>
+        <div class="cc"><small data-en="Instagram" data-hy="Instagram">Instagram</small><a href="https://instagram.com/social_effect_armenia/" target="_blank" rel="noopener">@social_effect_armenia</a></div>
         <div class="cc"><small data-en="Location" data-hy="Հասցե">Location</small><span data-en="Yerevan, Armenia" data-hy="Երևան, Հայաստան">Yerevan, Armenia</span></div>
       </div>
     </div>
@@ -261,11 +263,11 @@ form button[type=submit]{font-size:14px;padding:14px 26px}
       <div class="fields">
         <div class="field">
           <label for="f-name"><span data-en="Name" data-hy="Անուն">Name</span> <span class="req">*</span></label>
-          <input id="f-name" name="name" type="text" required autocomplete="name" placeholder="Anna Grigoryan">
+          <input id="f-name" data-placeholder="Աննա Գրիգորյան" name="name" type="text" required autocomplete="name" placeholder="Anna Grigoryan">
         </div>
         <div class="field">
           <label for="f-brand"><span data-en="Brand / Company" data-hy="Բրենդ / Ընկերություն">Brand / Company</span></label>
-          <input id="f-brand" name="brand" type="text" autocomplete="organization" placeholder="Your brand">
+          <input id="f-brand" data-placeholder="Ձեր բրենդը" name="brand" type="text" autocomplete="organization" placeholder="Your brand">
         </div>
         <div class="field">
           <label for="f-email"><span data-en="Email" data-hy="Էլ. հասցե">Email</span> <span class="req">*</span></label>
@@ -278,24 +280,24 @@ form button[type=submit]{font-size:14px;padding:14px 26px}
         <div class="field full">
           <label for="f-service"><span data-en="What do you need?" data-hy="Ի՞նչ է Ձեզ անհրաժեշտ">What do you need?</span></label>
           <select id="f-service" name="service">
-            <option value="SMM">Social media management</option>
-            <option value="Content">Content &amp; reels</option>
-            <option value="Advertising">Digital advertising</option>
-            <option value="Broadcast">Radio &amp; TV advertising</option>
-            <option value="SEO">SEO</option>
-            <option value="Branding">Branding &amp; identity</option>
-            <option value="Design">Graphic design</option>
-            <option value="Strategy">Marketing strategy</option>
-            <option value="Other" selected>Something else / not sure yet</option>
+            <option value="SMM" data-en="Social media management" data-hy="Սոցցանցերի կառավարում">Social media management</option>
+            <option value="Content" data-en="Content &amp; reels" data-hy="Բովանդակություն և հոլովակներ">Content &amp; reels</option>
+            <option value="Advertising" data-en="Digital advertising" data-hy="Թվային գովազդ">Digital advertising</option>
+            <option value="Broadcast" data-en="Radio &amp; TV advertising" data-hy="Ռադիո և հեռուստագովազդ">Radio &amp; TV advertising</option>
+            <option value="SEO" data-en="SEO" data-hy="Որոնողական օպտիմալացում">SEO</option>
+            <option value="Branding" data-en="Branding &amp; identity" data-hy="Բրենդինգ">Branding &amp; identity</option>
+            <option value="Design" data-en="Graphic design" data-hy="Գրաֆիկ դիզայն">Graphic design</option>
+            <option value="Strategy" data-en="Marketing strategy" data-hy="Մարքեթինգային ռազմավարություն">Marketing strategy</option>
+            <option value="Other" selected data-en="Something else / not sure yet" data-hy="Այլ կամ դեռ չեմ որոշել">Something else / not sure yet</option>
           </select>
         </div>
         <div class="field full">
           <label for="f-msg"><span data-en="Tell us about your project" data-hy="Պատմեք ձեր նախագծի մասին">Tell us about your project</span> <span class="req">*</span></label>
-          <textarea id="f-msg" name="message" required placeholder="Goals, timeline, budget range — whatever helps us understand the brief."></textarea>
+          <textarea id="f-msg" data-placeholder="Նպատակները, ժամկետները և նախատեսված բյուջեն" name="message" required placeholder="Goals, timeline, budget range — whatever helps us understand the brief."></textarea>
         </div>
       </div>
       <div class="form-foot">
-        <small data-en="We only use your details to reply to this enquiry." data-hy="Ձեր տվյալները օգտագործում ենք միայն այս հարցմանը պատասխանելու համար։">We only use your details to reply to this enquiry.</small>
+        <small data-en="FormSubmit forwards your details to us by email." data-hy="FormSubmit-ը ձեր տվյալները մեզ է փոխանցում էլ․ փոստով։">FormSubmit forwards your details to us by email.</small>
         <button type="submit" class="btn btn-primary" data-en="Send enquiry <span class='arrow'>↗</span>" data-hy="Ուղարկել հարցումը <span class='arrow'>↗</span>">Send enquiry <span class="arrow">↗</span></button>
       </div>
     </form>
@@ -309,20 +311,21 @@ form button[type=submit]{font-size:14px;padding:14px 26px}
       <a class="brand" href="index.html"><img src="assets/brand-mono-orange.png" alt="Social Effect"></a>
       <div class="footer-nav">
         <a href="index.html#services" data-en="Services" data-hy="Ծառայություններ">Services</a>
-        <a href="index.html#packages" data-en="Packages" data-hy="Փաթեթներ">Packages</a>
-        <a href="index.html#advertising" data-en="Advertising" data-hy="Գովազդ">Advertising</a>
-        <a href="index.html#design" data-en="Design" data-hy="Դիզայն">Design</a>
+        <a href="portfolio.html" data-en="Portfolio" data-hy="Պորտֆոլիո">Portfolio</a>
+        <a href="advertising.html" data-en="Advertising" data-hy="Գովազդ">Advertising</a>
+        <a href="design.html" data-en="Design" data-hy="Դիզայն">Design</a>
         <a href="cooperations.html" data-en="Cooperations" data-hy="Համագործակցություն">Cooperations</a>
         <a href="#start" data-en="Contact" data-hy="Կապ">Contact</a>
       </div>
     </div>
     <div class="footer-bot">
       <span>© <span id="yr"></span> Social Effect · <span data-en="Yerevan, Armenia" data-hy="Երևան, Հայաստան">Yerevan, Armenia</span></span>
-      <span class="tag" data-en="From ideas to realization" data-hy="Մտքերից մինչ իրականացում">From ideas to realization</span>
+      <span class="tag" data-en="From ideas to realisation" data-hy="Մտքերից մինչ իրականացում">From ideas to realisation</span>
     </div>
   </div>
 </footer>
 
+<script src="site.js"></script>
 <script>
 /* brand, instagram handle — order matches the "Our cooperation" highlight */
 const BRANDS = [
@@ -358,7 +361,7 @@ document.getElementById('wall').innerHTML = BRANDS.map(([name,handle],i)=>
    <span class="tag">@${handle}</span></a>`).join('');
 
 /* language toggle — same data-en/data-hy contract as the home page */
-let lang = 'en';
+let lang = siteLanguage("Մեր գործընկերները", "Ծանոթացեք այն բրենդերին, որոնց հետ աշխատել ենք։");
 function setLang(l){
   lang = l;
   document.querySelectorAll('[data-en]').forEach(el=>{
@@ -373,6 +376,7 @@ document.querySelectorAll('.lang button').forEach(b=>{
   });
 });
 
+setLang(lang);
 /* reveal on scroll */
 const io = new IntersectionObserver(es=>es.forEach(e=>{
   if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
