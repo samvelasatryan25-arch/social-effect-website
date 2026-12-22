@@ -27,15 +27,6 @@ function siteLanguage(title, description) {
   return current;
 }
 
-// Record intent only. Never pass the brief or contact details to analytics.
-document.addEventListener('click', event => {
-  const link = event.target.closest('a[href]');
-  if (!link) return;
-  if (link.hasAttribute("data-brief")) (window.dataLayer ||= []).push({event:"brief_click", language:document.documentElement.lang});
-  const channel = { 'mailto:': 'email', 'tel:': 'phone' }[link.protocol];
-  if (channel) (window.dataLayer ||= []).push({event:'contact_click', channel});
-});
-
 const brief = document.querySelector('#brief-form');
 if (brief) {
   const preview = document.querySelector('#preview');

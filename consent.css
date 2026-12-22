@@ -1,0 +1,9 @@
+#se-consent:not([hidden]){position:fixed;z-index:300;inset:auto 0 0;background:#fbf9f4;color:#160c04;display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;padding:14px 5vw;box-shadow:0 -2px 24px #0002;font:500 14px/1.45 var(--body);max-height:50vh;overflow:auto}
+#se-consent span{flex:1 1 340px}
+#se-consent a,#se-privacy{text-decoration:underline;text-underline-offset:3px}
+#se-consent button,#se-privacy{font:600 14px/1.4 var(--body);cursor:pointer;padding:11px 18px;border-radius:24px;background:#160c04;color:#fff;border:0}
+#se-privacy{display:block;margin:12px auto 24px}
+@media(max-width:580px){#se-consent a{width:100%}}
+#se-consent summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#se-consent details[open]{flex-basis:100%;overflow-wrap:anywhere}
+#se-consent details p{font:inherit;color:inherit;margin:8px 0;max-width:90ch}
