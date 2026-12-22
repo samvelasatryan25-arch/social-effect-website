@@ -82,7 +82,7 @@ body::after{
 .mobile-menu a .idx{font-size:14px;color:var(--orange);opacity:.7}
 
 /* ---------- HERO ---------- */
-.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:120px;padding-bottom:60px;overflow:hidden}
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:120px;padding-bottom:60px;overflow:hidden}
 .hero-bg{position:absolute;inset:0;z-index:0;background:
    radial-gradient(120% 90% at 85% 10%,rgba(250,115,29,.22),transparent 55%),
    radial-gradient(90% 70% at 0% 100%,rgba(250,115,29,.10),transparent 60%),
@@ -385,3 +385,10 @@ a.des:hover .go{gap:12px}
 .lang-hy .hero h1,.lang-hy .sec h2{max-width:100%;overflow-wrap:anywhere;line-height:1.14}
 .lang-hy .hero h1{font-size:clamp(32px,6.2vw,90px)}
 .lang-hy .sec h2{font-size:clamp(26px,4.4vw,60px)}
+.mobile-menu{overflow-y:auto;justify-content:safe center}
+.mobile-menu a{gap:10px;overflow-wrap:anywhere}
+.mobile-menu a .idx{flex-shrink:0}
+@media(max-width:480px){
+  .mobile-menu{padding:84px 20px 24px}
+  .mobile-menu a{font-size:clamp(18px,5.2vw,25px)}
+}
