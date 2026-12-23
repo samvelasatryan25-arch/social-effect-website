@@ -16,3 +16,11 @@
  .social .feature,.social article{grid-template-columns:1fr;gap:24px;padding-block:32px}
  .social .examples{align-items:start;flex-direction:column}
 }
+.social article a{text-decoration:underline;text-underline-offset:.2em;font-weight:700}
+.social .shotlist{background:var(--ink-3);padding:clamp(20px,3vw,40px);border-radius:18px}
+.social .shotlist p{margin:8px 0 20px;font-size:16px}
+.shotlist ol{list-style:none}
+.shotlist li{display:grid;grid-template-columns:4.5em 1fr;gap:8px;border-top:1px solid var(--line-dark);padding:16px 0}
+.shotlist strong{color:var(--orange);font-variant-numeric:tabular-nums}
+.social figcaption{line-height:1.65}
+@media(max-width:420px){.shotlist li{grid-template-columns:1fr}}

@@ -109,7 +109,8 @@
       </div>
       <p class="lede" data-en="One team for strategy, content, ads and design — so your message stays consistent everywhere." data-hy="Մեկ թիմ՝ ռազմավարության, բովանդակության, գովազդի և դիզայնի համար, որպեսզի ձեր ուղերձը մնա հետևողական ամենուր։">One team for strategy, content, ads and design — so your message stays consistent everywhere.</p>
     </div>
-    <p style="margin-bottom:2rem"><a id="social-link" class="btn btn-primary" href="social-media.html" data-en="Social media &amp; Reels →" data-hy="Սոցցանցեր և Reels →">Social media &amp; Reels →</a></p>
+    <p style="margin-bottom:2rem;display:flex;flex-wrap:wrap;gap:14px"><a id="social-link" class="btn btn-primary" href="social-media.html" data-en="Social media →" data-hy="Սոցցանցերի վարում →">Social media →</a>
+    <a class="btn btn-ghost" href="reels.html" data-en="Reels production →" data-hy="Reels (անգլերեն) →">Reels production →</a></p>
     <div class="svc-grid" id="svcGrid"></div>
   </div>
 </section>
@@ -198,7 +199,7 @@ let lang = siteLanguage("Մարքեթինգային գործակալությու
 function render(){
   document.getElementById('svcGrid').innerHTML = SERVICES.map((s,i)=>{
     const d=s[lang]; const social = lang === 'hy' ? 'social-media-hy.html' : 'social-media.html';
-    const link={smm:social,content:social+'#reels',ads:'advertising.html',design:'design.html',branding:'portfolio.html#branding'}[ICON[i]];
+    const link={smm:social,content:lang === 'hy' ? social+'#reels' : 'reels.html',ads:'advertising.html',design:'design.html',branding:'portfolio.html#branding'}[ICON[i]];
     const inner=`<span class="no">0${i+1}</span><img class="svc-ic" src="assets/icons/${ICON[i]}.svg?v=5" alt="" aria-hidden="true"><h3>${d[0]}</h3><p>${d[1]}</p>`;
     return link ? `<a class="svc reveal d${(i%3)+1}" href="${link}">${inner}</a>`
                 : `<div class="svc reveal d${(i%3)+1}">${inner}</div>`;
