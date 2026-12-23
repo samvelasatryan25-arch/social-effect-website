@@ -1,3 +1,25 @@
+// The same menu works on translated pages and both standalone service pages.
+(() => {
+  const toggle = document.getElementById('burger');
+  const menu = document.getElementById('mobileMenu');
+  if (!toggle || !menu) return;
+  function setOpen(open) {
+    menu.classList.toggle('open', open);
+    document.body.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+  }
+  toggle.addEventListener('click', () => setOpen(!menu.classList.contains('open')));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) setOpen(false); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && menu.classList.contains('open')) {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  new ResizeObserver(() => { if (!toggle.offsetWidth) setOpen(false); }).observe(toggle);
+  window.addEventListener('pageshow', () => setOpen(false));
+})();
+
 function siteLanguage(title, description) {
   let current = 'en';
   try { if (localStorage.getItem('social-effect-language') === 'hy') current = 'hy'; } catch {}

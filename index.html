@@ -10,12 +10,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Armenian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=7">
 <link rel="canonical" href="https://socialeffect.am/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Social Effect", "url": "https://socialeffect.am/", "sameAs": ["https://www.instagram.com/social_effect_armenia/"]}</script>
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <link rel="stylesheet" href="consent.css">
 <script defer src="analytics.js"></script>
+<link rel="stylesheet" href="navigation.css">
 </head>
 <body>
 
@@ -45,7 +46,7 @@
       <button data-lang="hy">ՀՅ</button>
     </div>
     <a href="contact.html#brief" class="btn btn-primary" data-en="Let's talk" data-hy="Կապ հաստատել">Let's talk</a>
-    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mobileMenu" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
@@ -167,7 +168,7 @@
 
 <div class="lightbox" id="lightbox"><button class="lb-close" id="lbClose" aria-label="Close">&times;</button><img id="lbImg" alt="Partner case study"></div>
 
-<script src="site.js"></script>
+<script src="site.js?v=2"></script>
 <script>
 const ICON = ['smm','content','ads','seo','branding','design','strategy','copy','email'];
 
@@ -219,13 +220,6 @@ function observe(){
 document.querySelectorAll('.lang button').forEach(b=>{
   b.addEventListener('click',()=>{lang=b.dataset.lang;document.querySelectorAll('.lang button').forEach(x=>x.classList.toggle('active',x===b));render();});
 });
-
-const nav=document.getElementById('nav');
-addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40),{passive:true});
-
-const burger=document.getElementById('burger'), mm=document.getElementById('mobileMenu');
-burger.addEventListener('click',()=>{mm.classList.toggle('open');document.body.style.overflow=mm.classList.contains('open')?'hidden':'';});
-mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mm.classList.remove('open');document.body.style.overflow='';}));
 
 // partner case-study lightbox
 (()=>{const lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),grid=document.querySelector('.partners-grid');

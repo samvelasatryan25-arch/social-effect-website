@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Armenian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=7">
 <link rel="stylesheet" href="social-media.css">
 <link rel="canonical" href="https://socialeffect.am/social-media-hy.html">
 <link rel="alternate" hreflang="en" href="https://socialeffect.am/social-media.html">
@@ -17,10 +17,38 @@
 <noscript><style>[data-brief]{display:none}</style></noscript>
 <link rel="stylesheet" href="consent.css">
 <script defer src="analytics.js"></script>
+<link rel="stylesheet" href="navigation.css">
 </head>
 <body class="social">
-<header class="wrap"><a href="index.html"><img width="88" src="assets/brand-word-orange.png" alt="Social Effect"></a>
-<a lang="en" href="social-media.html">English</a></header>
+<nav class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="Social Effect home">
+    <img src="assets/brand-mono-white.png" alt="Social Effect monogram">
+    <span>Social Effect</span>
+  </a>
+  <div class="nav-links">
+    <a href="index.html#services" data-en="Services" data-hy="Ծառայություններ">Ծառայություններ</a>
+    <a href="team.html" data-en="Team" data-hy="Թիմ">Թիմ</a>
+    <a href="advertising.html" data-en="Advertising" data-hy="Գովազդ">Գովազդ</a>
+    <a href="design.html" data-en="Design" data-hy="Դիզայն">Դիզայն</a>
+    <a href="contact.html" data-en="Contact" data-hy="Կապ">Կապ</a>
+  </div>
+  <div class="nav-right">
+    <div class="lang" role="group" aria-label="Language">
+      <a href="social-media.html" lang="en" hreflang="en">EN</a>
+      <a href="social-media-hy.html" lang="hy" hreflang="hy" class="active" aria-current="page">ՀՅ</a>
+    </div>
+    <a href="contact.html#brief" class="btn btn-primary" data-en="Let's talk" data-hy="Կապ հաստատել">Կապ հաստատել</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mobileMenu" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html#services"><span data-en="Services" data-hy="Ծառայություններ">Ծառայություններ</span><span class="idx">01</span></a>
+  <a href="team.html"><span data-en="Team" data-hy="Թիմ">Թիմ</span><span class="idx">02</span></a>
+  <a href="advertising.html"><span data-en="Advertising" data-hy="Գովազդ">Գովազդ</span><span class="idx">03</span></a>
+  <a href="design.html"><span data-en="Design" data-hy="Դիզայն">Դիզայն</span><span class="idx">04</span></a>
+  <a href="contact.html"><span data-en="Contact" data-hy="Կապ">Կապ</span><span class="idx">05</span></a>
+</div>
 <main>
 <div class="wrap feature">
 <div>
@@ -42,7 +70,7 @@
 <a href="https://www.instagram.com/social_effect_armenia/reel/DgFO_dns89a/">Social Effect-ի հոլովակը ↗</a>
 <a data-brief href="contact.html#brief">Ուղարկել նախագծի նկարագիրը →</a></section>
 </main>
-<script src="site.js"></script>
+<script src="site.js?v=2"></script>
 <script>
 try { localStorage.setItem('social-effect-language', document.documentElement.lang); } catch {}
 </script>
