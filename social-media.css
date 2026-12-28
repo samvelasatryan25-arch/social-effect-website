@@ -24,3 +24,9 @@
 .shotlist strong{color:var(--orange);font-variant-numeric:tabular-nums}
 .social figcaption{line-height:1.65}
 @media(max-width:420px){.shotlist li{grid-template-columns:1fr}}
+.social #report{scroll-margin-top:100px}
+.booking-cost:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin:24px 0;padding:clamp(16px,3vw,32px);background:var(--ink);color:var(--paper);border-radius:18px}
+.booking-cost label{display:flex;flex-direction:column;justify-content:space-between;gap:10px;font-weight:600;min-width:0}
+.booking-cost input{width:100%;min-width:0;border-radius:8px;border:0;padding:12px;background:var(--paper);color:var(--ink);font:inherit;font-size:18px}
+.booking-cost input:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.booking-cost output{grid-column:1/-1;color:var(--orange);font-size:20px;font-weight:700;overflow-wrap:anywhere}
